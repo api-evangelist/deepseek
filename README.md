@@ -100,7 +100,7 @@ Individual events and webhooks the provider emits.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Deepseek Agentic Access](https://apis.io/agentic-access/deepseek/deepseek-agentic-access/)
+- [DeepSeek Agentic Access](https://apis.io/agentic-access/deepseek/deepseek-agentic-access/)
 
 #### JSON-LD (1)
 
@@ -127,7 +127,16 @@ Postman and Open Collection request collections.
 - [DeepSeek Completion Chat User API](https://apis.io/collections/deepseek/open-deepseek-user-api/)
 - [DeepSeek User Balance API](https://apis.io/collections/deepseek/open-deepseek-user-balance-api/)
 
-#### Governance rules (5)
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [DeepSeek Chat Completions Api Phrasing Overlay](https://apis.io/overlays/deepseek/deepseek-chat-completions-api-phrasing-overlay/)
+- [DeepSeek Completions Api Phrasing Overlay](https://apis.io/overlays/deepseek/deepseek-completions-api-phrasing-overlay/)
+- [DeepSeek Models Api Phrasing Overlay](https://apis.io/overlays/deepseek/deepseek-models-api-phrasing-overlay/)
+- [DeepSeek User Api Phrasing Overlay](https://apis.io/overlays/deepseek/deepseek-user-api-phrasing-overlay/)
+
+#### Governance rules (6)
 
 Spectral rulesets for the provider's contracts.
 
@@ -135,32 +144,33 @@ Spectral rulesets for the provider's contracts.
 - [DeepSeek — chat completion api rules](https://apis.io/rules/deepseek/deepseek-chat-completion-api-rules/)
 - [DeepSeek — fim completion rules](https://apis.io/rules/deepseek/deepseek-fim-completion-rules/)
 - [DeepSeek — lists models api rules](https://apis.io/rules/deepseek/deepseek-lists-models-api-rules/)
+- [DeepSeek API Rules](https://apis.io/rules/deepseek/deepseek-rules/)
 - [DeepSeek — user balance api rules](https://apis.io/rules/deepseek/deepseek-user-balance-api-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Deepseek Authentication](https://apis.io/security/deepseek/deepseek-authentication/)
-- [Deepseek Domain Security](https://apis.io/security/deepseek/deepseek-domain-security/)
+- [DeepSeek Authentication](https://apis.io/security/deepseek/deepseek-authentication/)
+- [DeepSeek Domain Security](https://apis.io/security/deepseek/deepseek-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Deepseek Plans Pricing](https://apis.io/plans/deepseek/deepseek-plans-pricing/)
+- [DeepSeek Plans Pricing](https://apis.io/plans/deepseek/deepseek-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Deepseek Rate Limits](https://apis.io/rate-limits/deepseek/deepseek-rate-limits/)
+- [DeepSeek Rate Limits](https://apis.io/rate-limits/deepseek/deepseek-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Deepseek Finops](https://apis.io/finops/deepseek/deepseek-finops/)
+- [DeepSeek Finops](https://apis.io/finops/deepseek/deepseek-finops/)
 
 ## Where to find this API
 
@@ -178,18 +188,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 57.2 |
+| Contract quality | 59.0 |
 | Contract governance | 25.0 |
-| Operational transparency | 23.7 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 36.8 |
+| Access clarity | 36.2 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 22.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -202,7 +212,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -214,8 +224,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — AI & Biometrics
+**Regulatory alignment 17.3** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/deepseek/](https://apis.io/providers/deepseek/).
 
